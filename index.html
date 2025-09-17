@@ -4,16 +4,27 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Document</title>
+    <link rel="stylesheet" href="index.css" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=calendar_today"
+    />
   </head>
   <body>
     <div class="container">
       <h1 class="main-header">Age Calculator</h1>
-      <label for="" class="input-label">Enter your birth date</label>
-      <input type="text" class="input-date" /><i class="calender-icon"></i>
-      <button class="calculate">Calculate</button>
+      <div class="container-main">
+        <label for="" class="input-label">Enter your birth date</label>
+        <input type="text" class="input-date" />
+        <span class="material-symbols-outlined calendar-icon">
+          calendar_today
+        </span>
+        <button class="calculate">Calculate</button>
+      </div>
       <p class="result">
         You are <span class="age">21 years 10 months</span>old
       </p>
     </div>
   </body>
+  <script src="index.js"></script>
 </html>
